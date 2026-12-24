@@ -36,7 +36,7 @@ struct $modify(EditorPauseLayer) {
 
 struct $modify(EditorUI) {
     static void onModify(auto& self) {
-        (void)self.setHookPriority("EditorUI::keyDown", Priority::Replace);
+        (void)self.setHookPriority("EditorUI::keyDown", Priority::Late);
         (void)self.setHookPriority("EditorUI::keyUp", Priority::Late);
     }
 
