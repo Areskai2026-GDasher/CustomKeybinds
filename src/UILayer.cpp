@@ -328,9 +328,15 @@ struct $modify(UILayer) {
     }
 
     static inline bool allowKeyDownThrough = false;
-    void handleKeypress(cocos2d::enumKeyCodes key, bool down, double timestamp) {
+    void keyDown(enumKeyCodes key, double timestamp) {
         if (key == enumKeyCodes::KEY_Escape || allowKeyDownThrough) {
-            UILayer::handleKeypress(key, down, timestamp);
+            UILayer:keyDown(key, timestamp);
+            allowKeyDownThrough = false;
+        }
+    }
+    void keyUp(enumKeyCodes key, double timestamp) {
+        if (allowKeyDownThrough) {
+            UILayer::keyUp(key, timestamp);
             allowKeyDownThrough = false;
         }
     }
