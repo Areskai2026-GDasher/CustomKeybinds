@@ -14,7 +14,6 @@ jobs:
       matrix:
         target:
           - win
-          - mac
           - ios
           - android32
           - android64
