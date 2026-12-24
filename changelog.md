@@ -1,5 +1,6 @@
 ## v2.3.0
-- Bumped To v6.1.0
+- Bumped To <cs>v6.1.0</c>
+- Removed <cb>MacOS</c> Support
 
 ## v2.2.2
 - Revert touch trigger fix due to users prefering the old behavior
