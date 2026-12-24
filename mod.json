@@ -8,7 +8,10 @@
 	"version": "v1.0.0",
 	"id": "geode.keybind-changer",
 	"name": "Keybind Changer",
-	"developer": "Geode Team + GDasherW0RL4",
+	"developer": [
+		"Geode Team",
+		"GDasherW0RL4",
+	],
 	"description": "Allows Changing Keybinds In GD!",
 	"links": {
 		"source": "https://github.com/Areskai2026-GDasher/KeybindChanger"
