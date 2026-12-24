@@ -6,9 +6,9 @@
 		"ios": "2.2091"
 	},
 	"version": "v1.0.0",
-	"id": "geode.keybind-changer",
+	"id": "gdasherw0rl4.keybind-changer",
 	"name": "Keybind Changer",
-	"developer": "Geode Team, GDasherW0RL4",
+	"developer": "GDasherW0RL4",
 	"description": "Allows Changing Keybinds In GD!",
 	"links": {
 		"source": "https://github.com/Areskai2026-GDasher/KeybindChanger"
