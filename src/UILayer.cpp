@@ -334,10 +334,4 @@ struct $modify(UILayer) {
             allowKeyDownThrough = false;
         }
     }
-    void keyUp(enumKeyCodes key, double timestamp) {
-        if (allowKeyDownThrough) {
-            UILayer::keyUp(key, timestamp);
-            allowKeyDownThrough = false;
-        }
-    }
 };
